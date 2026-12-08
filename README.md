@@ -21,7 +21,7 @@ Include a test, say what the expected tokens were checked against, and update th
 
 ## Where they come from
 
-`llm/qwen3_5.skein` is the snapshot of Skein's `models/llm` at commit 73e57cb. Skein's repository is the source of truth for the recipes it
+`llm/qwen3_5.skein` is the snapshot of Skein's `models/llm` at 0.1.0-beta2 (commit 61e94ff), unchanged since 0.1.0-beta1. Skein's repository is the source of truth for the recipes it
 ships; they are copied here at Skein releases. Recipes from others live here.
 
 ## Licence
