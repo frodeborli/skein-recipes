@@ -19,6 +19,11 @@ it already knows.
 Include a test, say what the expected tokens were checked against, and update the SHA-256 in `index.json`
 (`sha256sum llm/<file>.skein`). Only `.skein` files are downloaded.
 
+## Where they come from
+
+`llm/qwen3_5.skein` is the snapshot of Skein's `models/llm` at commit 73e57cb. Skein's repository is the source of truth for the recipes it
+ships; they are copied here at Skein releases. Recipes from others live here.
+
 ## Licence
 
 MIT or Apache-2.0, at your choice.

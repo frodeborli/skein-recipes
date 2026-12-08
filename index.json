@@ -2,7 +2,7 @@
     "format": 1,
     "recipes": {
         "qwen3_5": {
-            "requires": "0.1.0",
+            "requires": "0.1.0-beta1",
             "models": {
                 "hf": [
                     "qwen3_5",
