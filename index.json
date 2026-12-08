@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "recipes": {
+        "qwen3_5": {
+            "requires": "0.1.0",
+            "models": {
+                "hf": [
+                    "qwen3_5",
+                    "qwen3_5_text"
+                ],
+                "gguf": [
+                    "qwen35"
+                ]
+            },
+            "files": {
+                "llm/qwen3_5.skein": "cd2cc5f36ed1ddf91c3b3330fa67b8be00207ea7ead2cc26f58c1cebf86a0133"
+            },
+            "test": "llm/qwen3_5.test.json"
+        }
+    }
+}

@@ -1,0 +1,24 @@
+# Skein model recipes
+
+How model families are wired, as [SkeinLang](https://github.com/frodeborli/skein) files that the `skein` model server downloads when it
+needs them. Recipes cannot read files, use the network or run code on the host.
+
+**Early.** SkeinLang version 1 is still a draft, `skein` is not released, and it can so far run an outside recipe only for model families
+it already knows.
+
+## Layout
+
+- `index.json`: the recipes by name. Each has `requires` (the lowest version of the `skein` PHP extension), `models` (`model_type` of
+  Hugging Face checkpoints, `general.architecture` of GGUF files), `files` (path and SHA-256, the recipe's main file first) and `test`.
+- `llm/`: language model decoders. A recipe exports `states(cfg, cap, pool, kvDtype, stateDtype)` and `decoder(cfg)`; its tensor names are
+  the Hugging Face ones.
+- `*.test.json`: a public model, a prompt and the tokens greedy decoding must give.
+
+## Adding or changing a recipe
+
+Include a test, say what the expected tokens were checked against, and update the SHA-256 in `index.json`
+(`sha256sum llm/<file>.skein`). Only `.skein` files are downloaded.
+
+## Licence
+
+MIT or Apache-2.0, at your choice.

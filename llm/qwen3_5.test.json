@@ -1,0 +1,8 @@
+{
+    "model": "Qwen/Qwen3.5-0.8B",
+    "prompt": "The capital of France is",
+    "prompt_ids": [760, 6511, 314, 9338, 369],
+    "sampling": "greedy",
+    "output_ids": [11751, 13, 198, 760, 6511, 314, 9338, 369, 11751, 13, 198, 760, 6511, 314, 9338, 369, 11751, 13, 198, 760, 6511, 314, 9338, 369],
+    "source": "Skein's own Qwen3.5 model class (73e57cb); the recipe gave the same tokens, from safetensors and from an F16 GGUF, on ggml-cuda. Not checked against transformers."
+}
